@@ -24,7 +24,7 @@ omniplot basically provide three different utilities
 - *Combining statistical analyses by scipy and statsmodels with matplotlib and seaborn.*
 
 - *Combining machine learning results with matplotlib and seaborn.* 
-- *Drawing complex plots otherwise you could have spent siginificant time and eforts to do it.* 
+- *Drawing complex plots otherwise you could have spent siginificant amount of time and eforts to do it.* 
 
 
 
